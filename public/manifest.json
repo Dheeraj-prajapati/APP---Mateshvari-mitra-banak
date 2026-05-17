@@ -1,0 +1,22 @@
+{
+  "name": "मातेश्वरी मित्र बैंक",
+  "short_name": "मातेश्वरी बैंक",
+  "description": "स्थानीय समिति प्रबंधन प्रणाली",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e40af",
+  "theme_color": "#1e40af",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

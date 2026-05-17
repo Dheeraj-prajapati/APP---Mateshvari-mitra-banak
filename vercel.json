@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "GOOGLE_SHEETS_SPREADSHEET_ID": "@google-sheets-spreadsheet-id",
+    "GOOGLE_SHEETS_CLIENT_EMAIL": "@google-sheets-client-email",
+    "GOOGLE_SHEETS_PRIVATE_KEY": "@google-sheets-private-key"
+  }
+}
